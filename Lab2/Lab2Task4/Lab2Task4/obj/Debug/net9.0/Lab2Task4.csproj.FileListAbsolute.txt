@@ -1,0 +1,15 @@
+/Users/oksanamikhalyncuk/Documents/ЧНУ/ПКПЗ/Lab2Task4/Lab2Task4/obj/Debug/net9.0/Lab2Task4.GeneratedMSBuildEditorConfig.editorconfig
+/Users/oksanamikhalyncuk/Documents/ЧНУ/ПКПЗ/Lab2Task4/Lab2Task4/obj/Debug/net9.0/Lab2Task4.AssemblyInfoInputs.cache
+/Users/oksanamikhalyncuk/Documents/ЧНУ/ПКПЗ/Lab2Task4/Lab2Task4/obj/Debug/net9.0/Lab2Task4.AssemblyInfo.cs
+/Users/oksanamikhalyncuk/Documents/ЧНУ/ПКПЗ/Lab2Task4/Lab2Task4/obj/Debug/net9.0/Lab2Task4.csproj.CoreCompileInputs.cache
+/Users/oksanamikhalyncuk/Documents/ЧНУ/ПКПЗ/Lab2Task4/Lab2Task4/obj/Debug/net9.0/Lab2Task4.sourcelink.json
+/Users/oksanamikhalyncuk/Documents/ЧНУ/ПКПЗ/Lab2Task4/Lab2Task4/bin/Debug/net9.0/Lab2Task4
+/Users/oksanamikhalyncuk/Documents/ЧНУ/ПКПЗ/Lab2Task4/Lab2Task4/bin/Debug/net9.0/Lab2Task4.deps.json
+/Users/oksanamikhalyncuk/Documents/ЧНУ/ПКПЗ/Lab2Task4/Lab2Task4/bin/Debug/net9.0/Lab2Task4.runtimeconfig.json
+/Users/oksanamikhalyncuk/Documents/ЧНУ/ПКПЗ/Lab2Task4/Lab2Task4/bin/Debug/net9.0/Lab2Task4.dll
+/Users/oksanamikhalyncuk/Documents/ЧНУ/ПКПЗ/Lab2Task4/Lab2Task4/bin/Debug/net9.0/Lab2Task4.pdb
+/Users/oksanamikhalyncuk/Documents/ЧНУ/ПКПЗ/Lab2Task4/Lab2Task4/obj/Debug/net9.0/Lab2Task4.dll
+/Users/oksanamikhalyncuk/Documents/ЧНУ/ПКПЗ/Lab2Task4/Lab2Task4/obj/Debug/net9.0/refint/Lab2Task4.dll
+/Users/oksanamikhalyncuk/Documents/ЧНУ/ПКПЗ/Lab2Task4/Lab2Task4/obj/Debug/net9.0/Lab2Task4.pdb
+/Users/oksanamikhalyncuk/Documents/ЧНУ/ПКПЗ/Lab2Task4/Lab2Task4/obj/Debug/net9.0/Lab2Task4.genruntimeconfig.cache
+/Users/oksanamikhalyncuk/Documents/ЧНУ/ПКПЗ/Lab2Task4/Lab2Task4/obj/Debug/net9.0/ref/Lab2Task4.dll

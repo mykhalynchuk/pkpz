@@ -1,0 +1,10 @@
+Messi;Lionel;Andres;Argentina;170;67;1987;6;24;+380971234567;Inter Miami;10;Forward;102;120
+Ronaldo;Cristiano;Santos;Portugal;185;80;1985;2;5;+380931112233;Al Nassr;7;Forward;115;130
+Modric;Luka;Ivan;Croatia;172;66;1985;9;9;+380991112244;Real Madrid;10;Midfielder;30;49
+Mbappe;Kylian;Lottin;France;178;73;1998;12;20;+380991223344;PSG;7;Forward;70;95
+Haaland;Erling;Braut;Norway;194;87;2000;7;21;+380662223344;Man City;9;Forward;85;60
+Pedri;Pedro;Gonzalez;Spain;176;65;2002;11;25;+380934445566;Barcelona;8;Midfielder;15;51
+DeBruyne;Kevin;Thomas;Belgium;181;75;1991;6;28;+380973335577;Man City;17;Midfielder;45;73
+Vinicius;Junior;Paulo;Brazil;177;69;2000;7;12;+380981112255;Real Madrid;20;Forward;40;66
+Griezmann;Antoine;Alexis;France;176;68;1991;3;21;+380991223355;Atletico Madrid;7;Forward;55;91
+Neymar;DaSilva;Santos;Brazil;175;70;1992;2;5;+380671114477;Al Hilal;11;Forward;68;85

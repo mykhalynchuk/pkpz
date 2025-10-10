@@ -1,0 +1,5 @@
+/Users/oksanamikhalyncuk/Documents/ЧНУ/ПКПЗ/Lab3/Lab3/obj/Debug/net9.0/Lab3.GeneratedMSBuildEditorConfig.editorconfig
+/Users/oksanamikhalyncuk/Documents/ЧНУ/ПКПЗ/Lab3/Lab3/obj/Debug/net9.0/Lab3.AssemblyInfoInputs.cache
+/Users/oksanamikhalyncuk/Documents/ЧНУ/ПКПЗ/Lab3/Lab3/obj/Debug/net9.0/Lab3.AssemblyInfo.cs
+/Users/oksanamikhalyncuk/Documents/ЧНУ/ПКПЗ/Lab3/Lab3/obj/Debug/net9.0/Lab3.csproj.CoreCompileInputs.cache
+/Users/oksanamikhalyncuk/Documents/ЧНУ/ПКПЗ/Lab3/Lab3/obj/Debug/net9.0/Lab3.sourcelink.json

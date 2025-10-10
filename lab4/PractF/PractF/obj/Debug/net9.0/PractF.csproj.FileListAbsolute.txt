@@ -1,0 +1,16 @@
+/Users/oksanamikhalyncuk/Documents/ЧНУ/ПКПЗ/PractF/PractF/bin/Debug/net9.0/PractF
+/Users/oksanamikhalyncuk/Documents/ЧНУ/ПКПЗ/PractF/PractF/bin/Debug/net9.0/PractF.deps.json
+/Users/oksanamikhalyncuk/Documents/ЧНУ/ПКПЗ/PractF/PractF/bin/Debug/net9.0/PractF.runtimeconfig.json
+/Users/oksanamikhalyncuk/Documents/ЧНУ/ПКПЗ/PractF/PractF/bin/Debug/net9.0/PractF.dll
+/Users/oksanamikhalyncuk/Documents/ЧНУ/ПКПЗ/PractF/PractF/bin/Debug/net9.0/PractF.pdb
+/Users/oksanamikhalyncuk/Documents/ЧНУ/ПКПЗ/PractF/PractF/obj/Debug/net9.0/PractF.GeneratedMSBuildEditorConfig.editorconfig
+/Users/oksanamikhalyncuk/Documents/ЧНУ/ПКПЗ/PractF/PractF/obj/Debug/net9.0/PractF.AssemblyInfoInputs.cache
+/Users/oksanamikhalyncuk/Documents/ЧНУ/ПКПЗ/PractF/PractF/obj/Debug/net9.0/PractF.AssemblyInfo.cs
+/Users/oksanamikhalyncuk/Documents/ЧНУ/ПКПЗ/PractF/PractF/obj/Debug/net9.0/PractF.csproj.CoreCompileInputs.cache
+/Users/oksanamikhalyncuk/Documents/ЧНУ/ПКПЗ/PractF/PractF/obj/Debug/net9.0/PractF.sourcelink.json
+/Users/oksanamikhalyncuk/Documents/ЧНУ/ПКПЗ/PractF/PractF/obj/Debug/net9.0/PractF.dll
+/Users/oksanamikhalyncuk/Documents/ЧНУ/ПКПЗ/PractF/PractF/obj/Debug/net9.0/refint/PractF.dll
+/Users/oksanamikhalyncuk/Documents/ЧНУ/ПКПЗ/PractF/PractF/obj/Debug/net9.0/PractF.pdb
+/Users/oksanamikhalyncuk/Documents/ЧНУ/ПКПЗ/PractF/PractF/obj/Debug/net9.0/PractF.genruntimeconfig.cache
+/Users/oksanamikhalyncuk/Documents/ЧНУ/ПКПЗ/PractF/PractF/obj/Debug/net9.0/ref/PractF.dll
+/Users/oksanamikhalyncuk/Documents/ЧНУ/ПКПЗ/PractF/PractF/bin/Debug/net9.0/InputData.txt

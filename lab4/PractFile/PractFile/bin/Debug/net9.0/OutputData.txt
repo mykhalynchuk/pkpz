@@ -1,0 +1,9 @@
+Messi;Lionel;Inter Miami; 120
+Ronaldo;Cristiano;Al Nassr; 130
+Mbappe;Kylian;PSG; 95
+Haaland;Erling;Man City; 60
+Pedri;Pedro;Barcelona; 51
+DeBruyne;Kevin;Man City; 73
+Vinicius;Junior;Real Madrid; 66
+Griezmann;Antoine;Atletico Madrid; 91
+Neymar;DaSilva;Al Hilal; 85

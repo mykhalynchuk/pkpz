@@ -1,0 +1,15 @@
+/Users/oksanamikhalyncuk/Documents/ЧНУ/ПКПЗ/Lab1_task3/Lab1_task3/bin/Debug/net9.0/Lab1_task3
+/Users/oksanamikhalyncuk/Documents/ЧНУ/ПКПЗ/Lab1_task3/Lab1_task3/bin/Debug/net9.0/Lab1_task3.deps.json
+/Users/oksanamikhalyncuk/Documents/ЧНУ/ПКПЗ/Lab1_task3/Lab1_task3/bin/Debug/net9.0/Lab1_task3.runtimeconfig.json
+/Users/oksanamikhalyncuk/Documents/ЧНУ/ПКПЗ/Lab1_task3/Lab1_task3/bin/Debug/net9.0/Lab1_task3.dll
+/Users/oksanamikhalyncuk/Documents/ЧНУ/ПКПЗ/Lab1_task3/Lab1_task3/bin/Debug/net9.0/Lab1_task3.pdb
+/Users/oksanamikhalyncuk/Documents/ЧНУ/ПКПЗ/Lab1_task3/Lab1_task3/obj/Debug/net9.0/Lab1_task3.GeneratedMSBuildEditorConfig.editorconfig
+/Users/oksanamikhalyncuk/Documents/ЧНУ/ПКПЗ/Lab1_task3/Lab1_task3/obj/Debug/net9.0/Lab1_task3.AssemblyInfoInputs.cache
+/Users/oksanamikhalyncuk/Documents/ЧНУ/ПКПЗ/Lab1_task3/Lab1_task3/obj/Debug/net9.0/Lab1_task3.AssemblyInfo.cs
+/Users/oksanamikhalyncuk/Documents/ЧНУ/ПКПЗ/Lab1_task3/Lab1_task3/obj/Debug/net9.0/Lab1_task3.csproj.CoreCompileInputs.cache
+/Users/oksanamikhalyncuk/Documents/ЧНУ/ПКПЗ/Lab1_task3/Lab1_task3/obj/Debug/net9.0/Lab1_task3.sourcelink.json
+/Users/oksanamikhalyncuk/Documents/ЧНУ/ПКПЗ/Lab1_task3/Lab1_task3/obj/Debug/net9.0/Lab1_task3.dll
+/Users/oksanamikhalyncuk/Documents/ЧНУ/ПКПЗ/Lab1_task3/Lab1_task3/obj/Debug/net9.0/refint/Lab1_task3.dll
+/Users/oksanamikhalyncuk/Documents/ЧНУ/ПКПЗ/Lab1_task3/Lab1_task3/obj/Debug/net9.0/Lab1_task3.pdb
+/Users/oksanamikhalyncuk/Documents/ЧНУ/ПКПЗ/Lab1_task3/Lab1_task3/obj/Debug/net9.0/Lab1_task3.genruntimeconfig.cache
+/Users/oksanamikhalyncuk/Documents/ЧНУ/ПКПЗ/Lab1_task3/Lab1_task3/obj/Debug/net9.0/ref/Lab1_task3.dll

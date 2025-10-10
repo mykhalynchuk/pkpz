@@ -1,0 +1,15 @@
+/Users/oksanamikhalyncuk/Documents/ЧНУ/ПКПЗ/Pract/Pract/bin/Debug/net9.0/Pract
+/Users/oksanamikhalyncuk/Documents/ЧНУ/ПКПЗ/Pract/Pract/bin/Debug/net9.0/Pract.deps.json
+/Users/oksanamikhalyncuk/Documents/ЧНУ/ПКПЗ/Pract/Pract/bin/Debug/net9.0/Pract.runtimeconfig.json
+/Users/oksanamikhalyncuk/Documents/ЧНУ/ПКПЗ/Pract/Pract/bin/Debug/net9.0/Pract.dll
+/Users/oksanamikhalyncuk/Documents/ЧНУ/ПКПЗ/Pract/Pract/bin/Debug/net9.0/Pract.pdb
+/Users/oksanamikhalyncuk/Documents/ЧНУ/ПКПЗ/Pract/Pract/obj/Debug/net9.0/Pract.GeneratedMSBuildEditorConfig.editorconfig
+/Users/oksanamikhalyncuk/Documents/ЧНУ/ПКПЗ/Pract/Pract/obj/Debug/net9.0/Pract.AssemblyInfoInputs.cache
+/Users/oksanamikhalyncuk/Documents/ЧНУ/ПКПЗ/Pract/Pract/obj/Debug/net9.0/Pract.AssemblyInfo.cs
+/Users/oksanamikhalyncuk/Documents/ЧНУ/ПКПЗ/Pract/Pract/obj/Debug/net9.0/Pract.csproj.CoreCompileInputs.cache
+/Users/oksanamikhalyncuk/Documents/ЧНУ/ПКПЗ/Pract/Pract/obj/Debug/net9.0/Pract.sourcelink.json
+/Users/oksanamikhalyncuk/Documents/ЧНУ/ПКПЗ/Pract/Pract/obj/Debug/net9.0/Pract.dll
+/Users/oksanamikhalyncuk/Documents/ЧНУ/ПКПЗ/Pract/Pract/obj/Debug/net9.0/refint/Pract.dll
+/Users/oksanamikhalyncuk/Documents/ЧНУ/ПКПЗ/Pract/Pract/obj/Debug/net9.0/Pract.pdb
+/Users/oksanamikhalyncuk/Documents/ЧНУ/ПКПЗ/Pract/Pract/obj/Debug/net9.0/Pract.genruntimeconfig.cache
+/Users/oksanamikhalyncuk/Documents/ЧНУ/ПКПЗ/Pract/Pract/obj/Debug/net9.0/ref/Pract.dll

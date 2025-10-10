@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AvaloniaProject">
+    <option name="projectPerEditor">
+      <map>
+        <entry key="Lab3Task3/MainWindow.axaml" value="Lab3Task3/Lab3Task3.csproj" />
+      </map>
+    </option>
+  </component>
+</project>

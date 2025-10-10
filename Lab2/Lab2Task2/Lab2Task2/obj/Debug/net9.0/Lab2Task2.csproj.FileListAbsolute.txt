@@ -1,0 +1,15 @@
+/Users/oksanamikhalyncuk/Documents/ЧНУ/ПКПЗ/Lab2Task2/Lab2Task2/bin/Debug/net9.0/Lab2Task2
+/Users/oksanamikhalyncuk/Documents/ЧНУ/ПКПЗ/Lab2Task2/Lab2Task2/bin/Debug/net9.0/Lab2Task2.deps.json
+/Users/oksanamikhalyncuk/Documents/ЧНУ/ПКПЗ/Lab2Task2/Lab2Task2/bin/Debug/net9.0/Lab2Task2.runtimeconfig.json
+/Users/oksanamikhalyncuk/Documents/ЧНУ/ПКПЗ/Lab2Task2/Lab2Task2/bin/Debug/net9.0/Lab2Task2.dll
+/Users/oksanamikhalyncuk/Documents/ЧНУ/ПКПЗ/Lab2Task2/Lab2Task2/bin/Debug/net9.0/Lab2Task2.pdb
+/Users/oksanamikhalyncuk/Documents/ЧНУ/ПКПЗ/Lab2Task2/Lab2Task2/obj/Debug/net9.0/Lab2Task2.GeneratedMSBuildEditorConfig.editorconfig
+/Users/oksanamikhalyncuk/Documents/ЧНУ/ПКПЗ/Lab2Task2/Lab2Task2/obj/Debug/net9.0/Lab2Task2.AssemblyInfoInputs.cache
+/Users/oksanamikhalyncuk/Documents/ЧНУ/ПКПЗ/Lab2Task2/Lab2Task2/obj/Debug/net9.0/Lab2Task2.AssemblyInfo.cs
+/Users/oksanamikhalyncuk/Documents/ЧНУ/ПКПЗ/Lab2Task2/Lab2Task2/obj/Debug/net9.0/Lab2Task2.csproj.CoreCompileInputs.cache
+/Users/oksanamikhalyncuk/Documents/ЧНУ/ПКПЗ/Lab2Task2/Lab2Task2/obj/Debug/net9.0/Lab2Task2.sourcelink.json
+/Users/oksanamikhalyncuk/Documents/ЧНУ/ПКПЗ/Lab2Task2/Lab2Task2/obj/Debug/net9.0/Lab2Task2.dll
+/Users/oksanamikhalyncuk/Documents/ЧНУ/ПКПЗ/Lab2Task2/Lab2Task2/obj/Debug/net9.0/refint/Lab2Task2.dll
+/Users/oksanamikhalyncuk/Documents/ЧНУ/ПКПЗ/Lab2Task2/Lab2Task2/obj/Debug/net9.0/Lab2Task2.pdb
+/Users/oksanamikhalyncuk/Documents/ЧНУ/ПКПЗ/Lab2Task2/Lab2Task2/obj/Debug/net9.0/Lab2Task2.genruntimeconfig.cache
+/Users/oksanamikhalyncuk/Documents/ЧНУ/ПКПЗ/Lab2Task2/Lab2Task2/obj/Debug/net9.0/ref/Lab2Task2.dll
