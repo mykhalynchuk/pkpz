@@ -1,0 +1,30 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+        x:Class="lab5_task1.MainWindow"
+        Title="lab5_task1">
+    <ScrollViewer>
+        <StackPanel Margin="20">
+
+            <TextBlock Text="Введіть дані про планету:" FontSize="18" Margin="0,0,0,10"/>
+
+            <TextBox x:Name="NameBox" Watermark="Назва"/>
+            <TextBox x:Name="TypeBox" Watermark="Тип (газовий гігант, земна...)"
+                     Margin="0,5,0,0"/>
+            <TextBox x:Name="MassBox" Watermark="Маса (кг)" Margin="0,5,0,0"/>
+            <TextBox x:Name="RadiusBox" Watermark="Радіус (м)" Margin="0,5,0,0"/>
+            <TextBox x:Name="DistanceBox" Watermark="Відстань від Сонця (км)"
+                     Margin="0,5,0,0"/>
+            <TextBox x:Name="MoonsBox" Watermark="Кількість супутників" Margin="0,5,0,0"/>
+            <CheckBox x:Name="LifeBox" Content="Має життя" Margin="0,10,0,0"/>
+
+            <Button Content="Показати інформацію" Click="OnShowClick" Margin="0,15,0,0"/>
+            <Button Content="Зберегти у файл" Click="OnSaveClick" Margin="0,5,0,0"/>
+
+            <TextBlock x:Name="OutputText" TextWrapping="Wrap" Margin="0,15,0,0"
+                       FontSize="14"/>
+        </StackPanel>
+    </ScrollViewer>
+</Window>

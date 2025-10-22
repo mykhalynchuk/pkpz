@@ -1,0 +1,66 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+        x:Class="lab6_task3.MainWindow"
+        Title="lab6_task3">
+      <Grid RowDefinitions="Auto,Auto,*,Auto" ColumnDefinitions="*,300">
+    <!-- Лівий блок: введення -->
+    <StackPanel Grid.Column="0" Spacing="8">
+      <TextBlock Text="Додати меблі" FontSize="16" FontWeight="Bold"/>
+      <WrapPanel >
+        <StackPanel Width="220">
+          <TextBlock Text="Назва:"/>
+          <TextBox Name="NameTextBox"/>
+        </StackPanel>
+
+        <StackPanel Width="120">
+          <TextBlock Text="Ціна:"/>
+          <TextBox Name="PriceTextBox"/>
+        </StackPanel>
+
+        <StackPanel Width="120">
+          <TextBlock Text="Довжина (см):"/>
+          <TextBox Name="LengthTextBox"/>
+        </StackPanel>
+
+        <StackPanel Width="120">
+          <TextBlock Text="Ширина (см):"/>
+          <TextBox Name="WidthTextBox"/>
+        </StackPanel>
+
+        <StackPanel Width="120">
+          <TextBlock Text="Висота (см):"/>
+          <TextBox Name="HeightTextBox"/>
+        </StackPanel>
+      </WrapPanel>
+
+      <WrapPanel >
+        <Button Name="AddBtn" Content="Додати" Width="120" Click="AddBtn_Click"/>
+        <Button Name="ClearInputsBtn" Content="Очистити поля" Width="120" Click="ClearInputsBtn_Click"/>
+      </WrapPanel>
+
+      <TextBlock Text="Сортування / Перегляд" FontWeight="Bold" Margin="0,10,0,0"/>
+      <WrapPanel >
+        <Button Name="SortByPriceBtn" Content="Сортувати за ціною (IComparable)" Width="240" Click="SortByPriceBtn_Click"/>
+        <Button Name="SortByMultiBtn" Content="Сортувати: ціна→об'єм (IComparer)" Width="240" Click="SortByMultiBtn_Click"/>
+      </WrapPanel>
+
+      <WrapPanel  Margin="0,6,0,0">
+        <Button Name="ShowAllBtn" Content="Показати список (IEnumerable)" Width="220" Click="ShowAllBtn_Click"/>
+        <Button Name="ClearListBtn" Content="Очистити список" Width="120" Click="ClearListBtn_Click"/>
+      </WrapPanel>
+    </StackPanel>
+
+    <!-- Правий блок: список -->
+    <StackPanel Grid.Column="1" Margin="12,0,0,0">
+      <TextBlock Text="Список меблів" FontSize="16" FontWeight="Bold"/>
+      <ListBox Name="FurnitureListBox" Height="380"/>
+    </StackPanel>
+
+    <!-- Нижній: лог/вивід -->
+    <TextBox Grid.Row="2" Grid.ColumnSpan="2" Name="OutputBox" Height="120" IsReadOnly="True" TextWrapping="Wrap" Margin="0,12,0,0"/>
+  </Grid>
+
+</Window>
